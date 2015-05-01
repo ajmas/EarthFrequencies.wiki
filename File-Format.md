@@ -9,6 +9,15 @@ Typically, you'll find the following in any radio frequency allocation chart or 
 
 The choice of tab-delimited file for the data was inspired by the GTFS and the realisation that in to make open data easy, we need to use data formats that are easy to contribute to. This typically means something that can easily be exported by Excel or other data source with the minimal of coding. Making use of computer parseable data is relatively straightforward, while encouraging people who are not IT experts to make data open is another challenge.
 
+**File: Manifest.txt**
+
+This is takes the form of 'field: value' and is intended to act as high level description of the data.
+
+- Region: two letter country code or itu/region-1, itu/region-2, itu/region-3 -- what about sub-regions?
+- Year: Year the information corresponds to
+- Website: Link to the official source for the data
+- Official: true/false -- whether the data represents an official source or community provide interpretation
+
 **File: frequency-blocks.txt**
 
 - column 1: Start frequency with unit
