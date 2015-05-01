@@ -36,3 +36,8 @@ This is takes the form of 'field: value' and is intended to act as high level de
 - column 4: Government/Non-Government/Shared used
 - column 5: Use
 - column 6: Footnotes
+
+**File: acronyms.txt**
+
+- column 1: acronym
+- column 2: Definition
