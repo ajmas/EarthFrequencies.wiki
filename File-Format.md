@@ -1,4 +1,4 @@
-This file format is very much a working draft, but should illustrate where we are trying to go with this. Any feedback is appreciated.
+This file format is very much a working draft, but should illustrate where we are trying to go with this. Any feedback and contributions are appreciated.
 
 Typically, you'll find the following in any radio frequency allocation chart or document:
 
