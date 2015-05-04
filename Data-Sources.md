@@ -7,8 +7,8 @@ As part of the work in building this project, frequency allocation charts and ta
 - au
   http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
 - br
-  http://www.anatel.gov.br/grandeseventos/en/spectrum.html
-  http://www.teleco.com.br/en/en_freq_no_brasil.asp  
+  - http://www.anatel.gov.br/grandeseventos/en/spectrum.html
+  - http://www.teleco.com.br/en/en_freq_no_brasil.asp  
 - ca
   https://www.ic.gc.ca/eic/site/smt-gst.nsf/vwapj/spectallocation-08.pdf/$FILE/spectallocation-08.pdf
   http://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/sf09686.html
