@@ -5,7 +5,7 @@ As part of the work in building this project, frequency allocation charts and ta
 
 - itu
 - au (Australia)
-  -http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
+    -http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
 - br (Brazil)
   - http://www.anatel.gov.br/grandeseventos/en/spectrum.html
   - http://www.teleco.com.br/en/en_freq_no_brasil.asp  
