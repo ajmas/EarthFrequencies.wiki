@@ -22,6 +22,7 @@ This is takes the form of 'field: value' and is intended to act as high level de
 
 - column 1: Start frequency with unit
 - column 2: End frequency with unit
+- column 3: Footnotes
 
 **File: frequency-allocations.txt**
 
@@ -36,6 +37,7 @@ This is takes the form of 'field: value' and is intended to act as high level de
 - column 4: Government/Non-Government/Shared used
 - column 5: Use
 - column 6: Footnotes
+- additional columns: these may exist and are defined by heading. For example used by EU: applications, european footnotes, standard, notes, ECC/ERC harmonisation measure
 
 **File: acronyms.txt**
 
