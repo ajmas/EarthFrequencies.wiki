@@ -5,7 +5,7 @@ As part of the work in building this project, frequency allocation charts and ta
 
 - itu
 - au (Australia)
-    -http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
+   - http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
 - br (Brazil)
   - http://www.anatel.gov.br/grandeseventos/en/spectrum.html
   - http://www.teleco.com.br/en/en_freq_no_brasil.asp  
@@ -20,7 +20,7 @@ As part of the work in building this project, frequency allocation charts and ta
 - eu (European Union)
   - http://www.erodocdb.dk/Docs/doc98/official/pdf/ercrep025.pdf   
 - in (India)
-  -http://www.wpc.dot.gov.in/Static/draftnfap2005revised.asp
+  - http://www.wpc.dot.gov.in/Static/draftnfap2005revised.asp
 - jp (Japane
   - http://www.tele.soumu.go.jp/e/adm/freq/search/share/plan.htm
 - md
