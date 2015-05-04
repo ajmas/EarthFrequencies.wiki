@@ -22,7 +22,7 @@ As part of the work in building this project, frequency allocation charts and ta
   - http://www.wpc.dot.gov.in/Static/draftnfap2005revised.asp
 - jp (Japan)
   - http://www.tele.soumu.go.jp/e/adm/freq/search/share/plan.htm
-- md
+- md (Republic of Moldova)
   - http://www.cept.org/files/1050/Tools%20and%20Services/EFIS%20-%20ECO%20Frequency%20Information%20System/National%20frequency%20tables/Moldova%20national%20table.pdf  
 - mx (Mexico)
   - http://www.cft.gob.mx/wb/Cofetel_2008/Cofe_imagenes_del_cnaf_2007
