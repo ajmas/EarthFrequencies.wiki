@@ -25,20 +25,22 @@ This is takes the form of 'field: value' and is intended to act as high level de
 - column 2: End frequency with unit
 - column 3: Footnotes
 
-**File: frequency-allocations.txt**
+**File: allocations.txt**
 
 - column 1: Start frequency with unit
 - column 2: End frequency with unit
+- column 3: Service Category
+- column 4: Primary/Secondary use
+- column 5: Reference
+- column 6: Description, optionally marked-up in HTML
+- column 7: Government/Non-Government/Shared used
+- column 8: Use
+- column 9: Footnotes
+- additional columns: these may exist and are defined by heading. For example used by EU: applications, european footnotes, standard, notes, ECC/ERC harmonisation measure
 
 **File: footnotes.txt**
 
-- column 1: Reference
-- column 2: Description, optionally marked-up in HTML
-- column 3: Primary/Secondary use
-- column 4: Government/Non-Government/Shared used
-- column 5: Use
-- column 6: Footnotes
-- additional columns: these may exist and are defined by heading. For example used by EU: applications, european footnotes, standard, notes, ECC/ERC harmonisation measure
+TODO
 
 **File: acronyms.txt**
 
