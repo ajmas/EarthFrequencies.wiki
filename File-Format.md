@@ -19,7 +19,7 @@ This is takes the form of 'field: value' and is intended to act as high level de
 - Official: true/false -- whether the data represents an official source or community provide interpretation
 - Language: Two letter language code. While many countries default to using English for these documents, some countries prefer to use their own language. One such example is Brazil.
 
-**File: frequency-blocks.txt**
+**File: frequency-bands.txt**
 
 - column 1: Start frequency with unit
 - column 2: End frequency with unit
