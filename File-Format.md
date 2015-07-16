@@ -27,6 +27,8 @@ This is takes the form of 'field: value' and is intended to act as high level de
 
 **File: allocations.txt**
 
+The allocations should fall within the blocks defined in the frequency-blocks.txt file.
+
 - column 1: Start frequency with unit
 - column 2: End frequency with unit
 - column 3: Service Category
