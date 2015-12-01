@@ -4,6 +4,7 @@ As part of the work in building this project, frequency allocation charts and ta
 *By Region, by Country Code*
 
 - itu
+   - http://www.itu.int/pub/R-REG-RR-2012
 - au (Australia)
    - http://www.acma.gov.au/webwr/radcomm/frequency_planning/spectrum_plan/aust_rf_spectrum_allocations_chart.pdf
 - br (Brazil)
