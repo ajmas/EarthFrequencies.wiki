@@ -43,7 +43,9 @@ recognising it as frequent primary or secondary language.
 Limitations
 -----------
 
-As indicated above, you should not use the data in this project in areas where there are legal and risk concerns. Data quality is always a challenge and even more so in volunteer projects. In these cases you should do your own audit and check with official data sources.
+As indicated above, you should not use the data in this project in areas where there are legal and risk concerns. Data quality is always a challenge and even more so in volunteer projects. Even if data comes from an official source, there may be errors either due to typo, conversion algorithms or from upstream.
+
+You are encouraged to do your own data audit and check with official data sources, if your use of this data depends on quality and accuracy.
 
 License
 -------
