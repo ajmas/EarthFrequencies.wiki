@@ -48,4 +48,4 @@ As indicated above, you should not use the data in this project in areas where t
 License
 -------
 
-Treat the data in this project as 'public domain', but it would be appreciated that sources are acknowledged in all cases.
+Treat the data in this project as 'public domain', though you should double check with upstream data sources, where applicable. It would be appreciated that sources are acknowledged in all cases.
