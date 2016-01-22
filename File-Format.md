@@ -21,9 +21,11 @@ without a need to do data mapping.
 
 ### General
 
+If a file contains both frequency & lower/upper frequency, then a non-empty value will decide which is being used for the current entry.
+
    - **frequency** - specific frequency (in Hz)
    - **lower_frequency** - lower frequency in a frequency band (in Hz)
-   - **upper_frequency** - upper frequency in a frequency band (in Hz)
+   - **upper_frequency** - upper frequency in a frequency band (in Hz). If this value is empty, while lower_frequency is defined, then treat the value as equivalent to +infinity.
    
 ### Frequency Allocation Tables
 
