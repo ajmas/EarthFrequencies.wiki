@@ -21,20 +21,20 @@ without a need to do data mapping.
 
 ### General
 
-   - frequency: specific frequency (in Hz)
-   - lower_frequency: lower frequency in a frequency band (in Hz)
-   - upper_frequency: upper frequency in a frequency band (in Hz)
+   - **frequency** - specific frequency (in Hz)
+   - **lower_frequency** - lower frequency in a frequency band (in Hz)
+   - **upper_frequency** - upper frequency in a frequency band (in Hz)
    
 ### Frequency Allocation Tables
 
-   - region: ITU region (ISO2 format, plus ITU1, ITU2, ITU3)
-   - sub-table: certain regions, such as the US, split their tables into 'sub-tables'
-   - lower_frequency: as described above
-   - upper_frequency: as described above   
-   - service: service name as defined in the ITU handbook. An entry with a dash (-) describes the band in general
-   - footnotes: footnotes describing service or band
+   - **region** - ITU region (ISO2 format, plus ITU1, ITU2, ITU3)
+   - **sub-table** - certain regions, such as the US, split their tables into 'sub-tables'
+   - **lower_frequency** - as described above
+   - **upper_frequency** - as described above   
+   - **service** - service name as defined in the ITU handbook. An entry with a dash (-) describes the band in general
+   - **footnotes** - footnotes describing service or band
    
 ### Frequency Allocation Footnotes
    
-   - ref: footnotes reference
-   - description: description of the footnote 
+   - **ref** - footnotes reference
+   - **description** - description of the footnote 
