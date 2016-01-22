@@ -1,15 +1,19 @@
-File Format
------------
 
 For the most part the data files are in the form of 'tab delimited' text files, using the
 UTF8 character set. This choice was made, since it makes it easier to open and edit the
 data files in spreadsheet applications and other applications, without needing to build
 any special parsers. The choice of UTF8 allows for broad selection of characters in the
-unicode range, while recognising in the general case the 
+unicode range, while recognising in the general case the characters used are within the
+256-byte range.
 
+## Text Files
 
-Fields & their Definitions
---------------------------
+Text files are tab-delimited and in UTF8 format. In all cases you should treat the first
+line of the file as a header line, with the entries indicating the data in the column. You
+should not depend on field offsets independent to the column name. While a certain column
+is encouraged, it is not enforced and it is possible for a file to contain additional fields.
+
+## Fields & their Definitions
 
 ### General
 
