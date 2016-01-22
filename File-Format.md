@@ -21,9 +21,9 @@ without a need to do data mapping.
 
 ### General
 
-   - frequency: specific frequency
-   - lower_frequency: lower frequency in a frequency band
-   - upper_frequency: upper frequency in a frequency band 
+   - frequency: specific frequency (in Hz)
+   - lower_frequency: lower frequency in a frequency band (in Hz)
+   - upper_frequency: upper frequency in a frequency band (in Hz)
    
 ### Frequency Allocation Tables
 
@@ -36,3 +36,5 @@ without a need to do data mapping.
    
 ### Frequency Allocation Footnotes
    
+   - ref: footnotes reference
+   - description: description of the footnote 
