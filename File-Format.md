@@ -17,7 +17,7 @@ is encouraged, it is not enforced and it is possible for a file to contain addit
 
 Irrespective of the file format used, the common field names are standardised, such that their
 meaning can be defined globally and easily interchanged between file formats used in this project,
-without a need to do data mapping.
+without a need to do data mapping. While the field names should be presented in lowercase, they should be considered case-insensitive, such that 'lower_frequency' and 'Lower_Frequency' are considered equivalent.
 
 ### General
 
