@@ -19,6 +19,7 @@ As part of the work in building this project, frequency allocation charts and ta
   - http://stakeholders.ofcom.org.uk/binaries/spectrum/spectrum-information/UKFAT_2013.pdf
 - eu (European Union)
   - http://www.erodocdb.dk/Docs/doc98/official/pdf/ercrep025.pdf   
+  - http://www.efis.dk/views2/search-general.jsp
 - in (India)
   - http://www.wpc.dot.gov.in/Static/draftnfap2005revised.asp
 - jp (Japan)
