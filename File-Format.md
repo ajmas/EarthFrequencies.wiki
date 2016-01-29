@@ -17,7 +17,7 @@ is encouraged, it is not enforced and it is possible for a file to contain addit
 
 Irrespective of the file format used, the common field names are standardised, such that their
 meaning can be defined globally and easily interchanged between file formats used in this project,
-without a need to do data mapping. While the field names should be presented in lowercase, they should be considered case-insensitive, such that 'lower_frequency' and 'Lower_Frequency' are considered equivalent.
+without a need to do data mapping. While the field names should be presented in lowercase, they should be considered case-insensitive, such that 'lower_frequency' and 'Lower_Frequency' are considered equivalent. Also, it is possible that files will contain additional fields, not listed here.
 
 ### General
 
@@ -35,7 +35,10 @@ If a file contains both frequency & lower/upper frequency, then a non-empty valu
    - **upper_frequency** - as described above   
    - **service** - service name as defined in the ITU handbook. An entry with a dash (-) describes the band in general
    - **footnotes** - footnotes describing service or band
-   
+   - **applications** - applications of service or band
+   - **standard** - standard describing the entry
+   - **notes** - freeform notes
+
 ### Frequency Allocation Footnotes
    
    - **ref** - footnotes reference
